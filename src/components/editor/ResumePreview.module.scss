@@ -1,0 +1,172 @@
+.container {
+  height: 100%;
+  overflow: auto;
+  padding: var(--space-6);
+  display: flex;
+  justify-content: center;
+  background-color: var(--neutral-background-medium);
+}
+
+.paper {
+  width: 100%;
+  max-width: 8.5in;
+  min-height: 11in;
+  background-color: white;
+  box-shadow: 
+    0 0 0 1px rgba(0, 0, 0, 0.05),
+    0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  border-radius: 2px;
+  padding: 0.75in;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 11pt;
+  line-height: 1.4;
+  color: #1a1a1a;
+}
+
+// Header
+.header {
+  text-align: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #374151;
+}
+
+.name {
+  font-size: 24pt;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+  color: #111827;
+  letter-spacing: -0.01em;
+}
+
+.contactRow {
+  font-size: 10pt;
+  color: #4b5563;
+  margin: 3px 0;
+}
+
+.sep {
+  color: #9ca3af;
+  margin: 0 8px;
+}
+
+// Sections
+.section {
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 11pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border-bottom: 1.5px solid #374151;
+  padding-bottom: 4px;
+  margin: 0 0 10px 0;
+  color: #374151;
+}
+
+.summary {
+  margin: 0;
+  text-align: justify;
+}
+
+// Entry (experience, education, project)
+.entry {
+  margin-bottom: 12px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.entryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  width: 100%;
+}
+
+.entryLeft {
+  flex: 1;
+  min-width: 0;
+}
+
+.entryRight {
+  flex-shrink: 0;
+  text-align: right;
+  font-size: 10pt;
+  color: #4b5563;
+  white-space: nowrap;
+}
+
+.entryTitle {
+  font-weight: bold;
+  color: #111827;
+}
+
+.entryCompany {
+  font-style: italic;
+  color: #4b5563;
+}
+
+.entrySubline {
+  font-size: 10pt;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.entryLocation {
+  color: #6b7280;
+}
+
+.gpa {
+  font-size: 10pt;
+}
+
+// Skills
+.skillRow {
+  margin-bottom: 4px;
+}
+
+.skillCategory {
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.skillList {
+  color: #374151;
+}
+
+// Technologies
+.technologies {
+  font-size: 10pt;
+  color: #4b5563;
+  margin-top: 2px;
+
+  em {
+    font-style: italic;
+  }
+}
+
+// Bullets
+.bullets {
+  margin: 4px 0 0 0;
+  padding-left: 20px;
+
+  li {
+    margin: 3px 0;
+  }
+}
+
+// Links need to be scoped inside .paper
+.paper a {
+  color: inherit;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}

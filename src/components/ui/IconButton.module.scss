@@ -1,0 +1,86 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  border: var(--border-width) solid transparent;
+  flex-shrink: 0;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--brand-border-strong);
+    outline-offset: 2px;
+  }
+
+  &.disabled,
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+  }
+}
+
+// Sizes
+.sm {
+  width: 28px;
+  height: 28px;
+
+  svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.md {
+  width: 36px;
+  height: 36px;
+}
+
+.lg {
+  width: 44px;
+  height: 44px;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+// Variants
+.default {
+  background-color: var(--neutral-background-medium);
+  color: var(--neutral-on-background-medium);
+
+  &:hover:not(:disabled) {
+    background-color: var(--neutral-border-weak);
+    color: var(--neutral-on-background-strong);
+  }
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--neutral-on-background-medium);
+
+  &:hover:not(:disabled) {
+    background-color: var(--neutral-alpha-weak);
+    color: var(--neutral-on-background-strong);
+  }
+}
+
+.outline {
+  background-color: transparent;
+  color: var(--neutral-on-background-medium);
+  border-color: var(--neutral-border-medium);
+
+  &:hover:not(:disabled) {
+    background-color: var(--neutral-alpha-weak);
+    border-color: var(--neutral-border-strong);
+    color: var(--neutral-on-background-strong);
+  }
+}

@@ -1,0 +1,234 @@
+// Design tokens matching portfolio aesthetic
+// Light theme with slate neutrals, indigo brand, violet accent
+
+:root {
+  // ========================================
+  // COLORS - Slate Neutral System
+  // ========================================
+  
+  // Static colors
+  --static-white: #ffffff;
+  --static-black: #0f172a;
+  --static-transparent: transparent;
+  --static-white-medium: rgba(255, 255, 255, 0.8);
+  --static-black-medium: rgba(15, 23, 42, 0.8);
+
+  // Slate scale (neutral)
+  --slate-50: #f8fafc;
+  --slate-100: #f1f5f9;
+  --slate-200: #e2e8f0;
+  --slate-300: #cbd5e1;
+  --slate-400: #94a3b8;
+  --slate-500: #64748b;
+  --slate-600: #475569;
+  --slate-700: #334155;
+  --slate-800: #1e293b;
+  --slate-900: #0f172a;
+  --slate-950: #020617;
+
+  // Indigo scale (brand)
+  --indigo-50: #eef2ff;
+  --indigo-100: #e0e7ff;
+  --indigo-200: #c7d2fe;
+  --indigo-300: #a5b4fc;
+  --indigo-400: #818cf8;
+  --indigo-500: #6366f1;
+  --indigo-600: #4f46e5;
+  --indigo-700: #4338ca;
+  --indigo-800: #3730a3;
+  --indigo-900: #312e81;
+
+  // Violet scale (accent)
+  --violet-50: #f5f3ff;
+  --violet-100: #ede9fe;
+  --violet-200: #ddd6fe;
+  --violet-300: #c4b5fd;
+  --violet-400: #a78bfa;
+  --violet-500: #8b5cf6;
+  --violet-600: #7c3aed;
+  --violet-700: #6d28d9;
+  --violet-800: #5b21b6;
+  --violet-900: #4c1d95;
+
+  // Semantic colors
+  --page-background: var(--static-white);
+  --surface-background: var(--static-white-medium);
+  --surface-border: rgba(100, 116, 139, 0.2);
+
+  // Neutral semantic
+  --neutral-background-weak: var(--static-white);
+  --neutral-background-medium: var(--slate-100);
+  --neutral-background-strong: var(--slate-800);
+  --neutral-on-background-weak: var(--slate-500);
+  --neutral-on-background-medium: var(--slate-600);
+  --neutral-on-background-strong: var(--slate-900);
+  --neutral-border-weak: var(--slate-200);
+  --neutral-border-medium: var(--slate-300);
+  --neutral-border-strong: var(--slate-400);
+  --neutral-alpha-weak: rgba(100, 116, 139, 0.1);
+  --neutral-alpha-medium: rgba(100, 116, 139, 0.2);
+  --neutral-alpha-strong: rgba(100, 116, 139, 0.4);
+
+  // Brand semantic (indigo)
+  --brand-background-weak: var(--indigo-50);
+  --brand-background-medium: var(--indigo-100);
+  --brand-background-strong: var(--indigo-600);
+  --brand-on-background-weak: var(--indigo-400);
+  --brand-on-background-medium: var(--indigo-500);
+  --brand-on-background-strong: var(--indigo-700);
+  --brand-border-weak: var(--indigo-200);
+  --brand-border-medium: var(--indigo-300);
+  --brand-border-strong: var(--indigo-500);
+  --brand-solid-strong: var(--slate-900);
+  --brand-solid-medium: var(--static-black);
+  --brand-on-solid-strong: var(--static-white);
+
+  // Accent semantic (violet)
+  --accent-background-weak: var(--violet-50);
+  --accent-background-medium: var(--violet-100);
+  --accent-background-strong: var(--violet-600);
+  --accent-on-background-weak: var(--violet-400);
+  --accent-on-background-medium: var(--violet-500);
+  --accent-on-background-strong: var(--violet-700);
+  --accent-border-weak: var(--violet-200);
+  --accent-border-medium: var(--violet-300);
+  --accent-border-strong: var(--violet-500);
+
+  // Success
+  --success-background-weak: #f0fdf4;
+  --success-on-background-strong: #15803d;
+  --success-border-medium: #86efac;
+
+  // Warning
+  --warning-background-weak: #fffbeb;
+  --warning-on-background-strong: #b45309;
+  --warning-border-medium: #fcd34d;
+
+  // Danger
+  --danger-background-weak: #fef2f2;
+  --danger-on-background-strong: #dc2626;
+  --danger-border-medium: #fca5a5;
+
+  // ========================================
+  // TYPOGRAPHY
+  // ========================================
+  
+  --font-family-primary: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+  --font-family-secondary: var(--font-instrument-serif), Georgia, serif;
+  --font-family-mono: var(--font-jetbrains-mono), 'SF Mono', 'Fira Code', monospace;
+
+  // Font sizes
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+  --font-size-5xl: 3rem;
+
+  // Font weights
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  // Line heights
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  // ========================================
+  // SPACING
+  // ========================================
+  
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  // ========================================
+  // BORDERS & RADIUS
+  // ========================================
+  
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  --border-width: 1px;
+  --border-width-2: 2px;
+
+  // ========================================
+  // SHADOWS
+  // ========================================
+  
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+  // ========================================
+  // TRANSITIONS
+  // ========================================
+  
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 200ms ease-in-out;
+  --transition-slow: 300ms ease-in-out;
+  --transition-slower: 500ms ease-in-out;
+
+  // ========================================
+  // Z-INDEX
+  // ========================================
+  
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-tooltip: 600;
+  --z-toast: 700;
+
+  // ========================================
+  // LAYOUT
+  // ========================================
+  
+  --header-height: 64px;
+  --sidebar-width: 280px;
+  --sidebar-collapsed-width: 64px;
+  --panel-min-width: 320px;
+  
+  // Backdrop blur
+  --backdrop-blur: blur(12px);
+}
+
+// Dark theme overrides (optional for future)
+[data-theme="dark"] {
+  --page-background: var(--slate-950);
+  --surface-background: rgba(15, 23, 42, 0.8);
+  --surface-border: rgba(148, 163, 184, 0.2);
+
+  --neutral-background-weak: var(--slate-900);
+  --neutral-background-medium: var(--slate-800);
+  --neutral-background-strong: var(--slate-200);
+  --neutral-on-background-weak: var(--slate-400);
+  --neutral-on-background-medium: var(--slate-300);
+  --neutral-on-background-strong: var(--static-white);
+  --neutral-border-weak: var(--slate-800);
+  --neutral-border-medium: var(--slate-700);
+  --neutral-border-strong: var(--slate-600);
+}

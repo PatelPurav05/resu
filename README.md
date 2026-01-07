@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Resu - Modern Resume Builder
+
+A modern, elegant resume builder that uses LaTeX for beautiful formatting while remaining accessible to users who don't know LaTeX through templates and quick-insert components.
+
+## Features
+
+- **LaTeX Editor** - Full-featured Monaco editor with syntax highlighting
+- **Live PDF Preview** - See your changes in real-time
+- **ATS-Optimized Templates** - Professional templates that pass applicant tracking systems
+- **Export Options** - Download as PDF or DOCX
+- **Quick Insert** - Add common resume sections with one click
+- **ATS Compatibility Checker** - Real-time scoring and suggestions
+
+## Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Styling**: SCSS with custom design tokens (matching portfolio aesthetic)
+- **Editor**: Monaco Editor (same as VS Code)
+- **PDF Rendering**: react-pdf with PDF.js
+- **DOCX Export**: docx library
+- **Fonts**: DM Sans, Instrument Serif, JetBrains Mono
+
+## Design System
+
+The UI follows a minimal, professional aesthetic with:
+- Light theme with slate neutrals
+- Indigo as the primary brand color
+- Violet accents
+- Subtle paper grain texture
+- Translucent surfaces with backdrop blur
+- Clean typography with serif headings
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+# Install dependencies
+pnpm install
+
+# Run development server
 pnpm dev
-# or
-bun dev
+
+# Build for production
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/
+├── app/                    # Next.js App Router pages
+├── components/
+│   ├── editor/            # LaTeX editor and PDF preview
+│   ├── icons/             # SVG icon components
+│   ├── layout/            # Header, Sidebar, EditorLayout
+│   ├── sidebar/           # Template picker, quick actions, ATS checker
+│   └── ui/                # Reusable UI components
+├── lib/
+│   └── templates/         # Resume templates
+└── styles/                # Global styles and design tokens
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## LaTeX Compilation
 
-## Learn More
+**Note**: This project provides the frontend for resume editing. To compile LaTeX to PDF, you'll need a backend service. Options include:
 
-To learn more about Next.js, take a look at the following resources:
+1. **Overleaf CLSI** - Self-hosted LaTeX compilation service
+2. **LaTeX.Online API** - Third-party LaTeX compilation
+3. **Texlive in Docker** - Run TeX Live in a container
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Templates
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The app includes 4 ATS-optimized templates:
+- **Professional Classic** - Traditional corporate format
+- **Modern Minimal** - Sleek, contemporary design
+- **Tech Simple** - Optimized for technical roles
+- **Executive Bold** - For leadership positions
 
-## Deploy on Vercel
+## Contributing
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Contributions are welcome! Please read the contributing guidelines first.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+MIT License

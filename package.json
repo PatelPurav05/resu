@@ -9,12 +9,27 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@floating-ui/react-dom": "^2.1.6",
+    "@monaco-editor/react": "^4.7.0",
+    "classnames": "^2.5.1",
+    "docx": "^9.5.1",
+    "file-saver": "^2.0.5",
+    "html-to-docx": "^1.8.0",
+    "html2canvas": "^1.4.1",
+    "html2pdf.js": "^0.13.0",
+    "jspdf": "^4.0.0",
     "next": "16.1.1",
+    "pdfjs-dist": "^5.4.530",
+    "puppeteer": "^24.34.0",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "react-pdf": "^10.3.0",
+    "react-to-pdf": "^3.0.0",
+    "sass": "^1.97.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/file-saver": "^2.0.7",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
